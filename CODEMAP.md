@@ -50,6 +50,6 @@ Ayakage 是原生 Rust 应用，从 OpenSeeFace 的 UDP 输入驱动模型参数
 | `CONTRIBUTING.md` | 开发 | 可执行验证入口及数据格式约定 |
 | `CHANGELOG.md` | 发布 | 按版本记录产品行为与发布边界 |
 | `AGENTS.md` | 导航 | 当前源码与地图维护协议 |
-| `LICENSE` | 许可 | 应用代码 MIT 许可 |
+| `LICENSE` | 许可 | 应用代码 MITNC-1.0 许可 |
 | `THIRD_PARTY.md` | 许可 | 运行时、UI、字体及外部面捕来源 |
 | `talk.md` | 背景 | 开发前对 Linux 开源 Live2D 生态的讨论原文 |
