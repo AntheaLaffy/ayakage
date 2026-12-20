@@ -3,6 +3,7 @@
 让角色随你而动。
 
 [![CI](https://github.com/AntheaLaffy/ayakage/actions/workflows/ci.yml/badge.svg)](https://github.com/AntheaLaffy/ayakage/actions/workflows/ci.yml)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 面向 Linux / Wayland 的开源 Live2D 虚拟主播软件。首个 MVP 把现有模型、OpenSeeFace 面捕和 OBS 串起来；用纯 Rust 的 Mocari 运行时加载 `.moc3`，不依赖官方闭源 Cubism Core，也不需要定制 Godot。
 
@@ -116,4 +117,4 @@ Mod+F1 { spawn "/path/to/ayakage" "--command" "expression:F01"; }
 
 暂未包含模型制作、手机追踪、VTube Studio 插件 API、道具系统、虚拟摄像头、Spout 和 VNet。原生窗口 / UDP / 模型渲染的验证结果见 [验证记录](docs/VERIFICATION.md)；摄像头实机和 OBS 最终录制需要结合你的设备确认。
 
-开发入口见 [CONTRIBUTING.md](CONTRIBUTING.md)，范围与后续方向见 [MVP](docs/MVP.md) 和 [路线图](docs/ROADMAP.md)。本项目采用 MIT 许可，依赖与字体说明见 [THIRD_PARTY.md](THIRD_PARTY.md)。
+开发入口见 [CONTRIBUTING.md](CONTRIBUTING.md)，范围与后续方向见 [MVP](docs/MVP.md) 和 [路线图](docs/ROADMAP.md)。本项目采用 [MITNC-1.0（MIT + NO CLAUDE License）](LICENSE) 许可，依赖与字体说明见 [THIRD_PARTY.md](THIRD_PARTY.md)。

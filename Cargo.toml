@@ -4,7 +4,7 @@ version = "0.1.1"
 edition = "2024"
 rust-version = "1.95"
 description = "An open-source, Linux-first Live2D VTuber studio"
-license = "MIT"
+license-file = "LICENSE"
 repository = "https://github.com/AntheaLaffy/ayakage"
 
 [dependencies]
